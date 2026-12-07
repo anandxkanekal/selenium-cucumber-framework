@@ -1,0 +1,14 @@
+target/
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+allure-results/
+allure-report/
+.allure/
+*.log
+/tools/webdriver/**/*.exe
+/tools/webdriver/**/*.zip
